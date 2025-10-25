@@ -1,0 +1,1100 @@
+{
+  "pipes": [
+  {
+    "name": "PVC Pipes",
+    "image": "./images/products/pipes/PVC_pipe.webp",
+    "variants": [
+      { "size": "1-1/2'", "price": 120 },
+      { "size": "2'", "price": 150 },
+      { "size": "3'", "price": 180 },
+      { "size": "4'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC Pipes",
+    "image": "./images/products/pipes/APVC-pipe.webp",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Pipes",
+    "image": "./images/products/pipes/CPVC-pipe.jpg",
+    "variants": [
+      { "size": "3/4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "Jay Bhavani Garden Pipe",
+    "image": "./images/products/pipes/garden-pipe.jpg",
+    "variants": [
+      { "size": "1000 feet", "price": 150 },
+      { "size": "500 feet", "price": 180 },
+      { "size": "1 mtr", "price": 180 },
+      { "size": "1 feet", "price": 180 }
+    ]
+  },
+  {
+    "name": "Kothari Garden Pipe",
+    "image": "./images/products/pipes/garden-pipe.jpg",
+    "variants": [
+      { "size": "1000 feet", "price": 150 },
+      { "size": "500 feet", "price": 180 },
+      { "size": "1 mtr", "price": 180 },
+      { "size": "1 feet", "price": 180 }
+    ]
+  },
+  {
+    "name": "Paras Garden Pipe",
+    "image": "./images/products/pipes/garden-pipe.jpg",
+    "variants": [
+      { "size": "1000 feet", "price": 150 },
+      { "size": "500 feet", "price": 180 },
+      { "size": "1 mtr", "price": 180 },
+      { "size": "1 feet", "price": 180 }
+    ]
+  },
+  {
+    "name": "Shri Ganesh Garden Pipe",
+    "image": "./images/products/pipes/garden-pipe.jpg",
+    "variants": [
+      { "size": "1000 feet", "price": 150 },
+      { "size": "500 feet", "price": 180 },
+      { "size": "1 mtr", "price": 180 },
+      { "size": "1 feet", "price": 180 }
+    ]
+  }
+],
+ "plumber": [
+  {
+    "name": "APVC Pipes",
+    "image": "./images/products/plumbing/APVC-pipe.webp",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Pipes",
+    "image": "./images/products/plumbing/CPVC-pipe.jpg",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "SWR Pipes",
+    "image": "./images/products/plumbing/SWR-pipe.jpg",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "PVC Pipes",
+    "image": "./images/products/plumbing/PVC_pipe.webp",
+    "variants": [
+      { "size": "1-1/2'", "price": 120 },
+      { "size": "2'", "price": 150 },
+      { "size": "3'", "price": 180 },
+      { "size": "4'", "price": 220 }
+    ]
+  },
+  {
+    "name": "Br. Elbo",
+    "image": "./images/products/plumbing/FIN-APVC-br-elbo.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "Br. FTA",
+    "image": "./images/products/plumbing/FIN-APVC-br-fta.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "Br. MTA",
+    "image": "./images/products/plumbing/FIN-APVC-br-mta.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC collar",
+    "image": "./images/products/plumbing/FIN-APVC-collar.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC Elbo",
+    "image": "./images/products/plumbing/FIN-APVC-elbo.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC Endcap",
+    "image": "./images/products/plumbing/FIN-APVC-endcap.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC FTA",
+    "image": "./images/products/plumbing/FIN-APVC-fta.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC hexnipple",
+    "image": "./images/products/plumbing/FIN-APVC-hexnipple.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "Non return halve",
+    "image": "./images/products/plumbing/FIN-APVC-nonreturnhall.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC Reducer",
+    "image": "./images/products/plumbing/FIN-APVC-reducer.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC Show-Bend",
+    "image": "./images/products/plumbing/FIN-APVC-showbend.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC Step-over",
+    "image": "./images/products/plumbing/FIN-APVC-stepover.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC Tank Nipple",
+    "image": "./images/products/plumbing/FIN-APVC-tanknipple.jpeg",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC Tank Socket",
+    "image": "./images/products/plumbing/FIN-APVC-tanksocket.webp",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC Thread end cap",
+    "image": "./images/products/plumbing/FIN-APVC-threadedend.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC Union",
+    "image": "./images/products/plumbing/FIN-APVC-union.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "Bush",
+    "image": "./images/products/plumbing/FIN-APVC-bush.png",
+    "variants": [
+      { "size": "1-1/2'", "price": 120 },
+      { "size": "2'", "price": 150 },
+      { "size": "3'", "price": 180 },
+      { "size": "4'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC Reduce tee",
+    "image": "./images/products/plumbing/FIN-APVCreducetee.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Ballvalve",
+    "image": "./images/products/plumbing/FIN-CPVC-ballvalve.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Tank Socket",
+    "image": "./images/products/plumbing/FIN-APVC-tanksocket.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Bend",
+    "image": "./images/products/plumbing/FIN-CPVC-Bend.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Br. tee",
+    "image": "./images/products/plumbing/FIN-CPVC-br-tee.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Br. Elbo",
+    "image": "./images/products/plumbing/FIN-CPVC-br.elbo.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Tank Nipple",
+    "image": "./images/products/plumbing/FIN-APVC-tankniple.jpg",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Br. FTA",
+    "image": "./images/products/plumbing/FIN-CPVC-br.fta.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Bush",
+    "image": "./images/products/plumbing/FIN-CPVC-bush.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Collar",
+    "image": "./images/products/plumbing/FIN-CPVC-collar.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Cross tee",
+    "image": "./images/products/plumbing/FIN-CPVC-crosstee.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC elbo",
+    "image": "./images/products/plumbing/FIN-CPVC-elbo.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Endcap",
+    "image": "./images/products/plumbing/FIN-CPVC-endcap.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC FTA",
+    "image": "./images/products/plumbing/FIN-CPVC-fta.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Br. MTA",
+    "image": "./images/products/plumbing/FIN-CPVC-MTA.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC MTA",
+    "image": "./images/products/plumbing/FIN-CPVC-mtareg.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Show bend",
+    "image": "./images/products/plumbing/FIN-CPVC-showbend.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Tee",
+    "image": "./images/products/plumbing/FIN-CPVC-tee.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Reducing tee",
+    "image": "./images/products/plumbing/FIN-CPVC-teereduce.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "CPVC Union",
+    "image": "./images/products/plumbing/FIN-CPVC-union.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "SWR Collar",
+    "image": "./images/products/plumbing/FIN-SWR-collar.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "SWR Plain Tee ",
+    "image": "./images/products/plumbing/FIN-SWR-plain tee.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "SWR Plug Bend",
+    "image": "./images/products/plumbing/FIN-SWR-plunbend.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "SWR Reducer ",
+    "image": "./images/products/plumbing/FIN-SWR-reducer.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "SWR Show Bend",
+    "image": "./images/products/plumbing/FIN-SWR-showbend.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "SWR Bend",
+    "image": "./images/products/plumbing/SWR-bend.webp",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "SWR Clampa ",
+    "image": "./images/products/plumbing/SWR-clampa.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "SWR Plug Tee",
+    "image": "./images/products/plumbing/FIN-SWR-Plugtee.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "Lubricant",
+    "image": "./images/products/plumbing/lubricant.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "APVC Solvent",
+    "image": "./images/products/plumbing/FIN_APVC-soln.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "CPVC Solvent",
+    "image": "./images/products/plumbing/CPVC-soln.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "Jai Kisan Tube",
+    "image": "./images/products/plumbing/jai_kisantube.webp",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "Jai Kisan",
+    "image": "./images/products/plumbing/jai-kisansoln.jpg",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  }
+],
+"gavande":[
+  {
+    "name": "Thapi",
+    "image": "./images/products/gavandee/thapi.webp",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "Ghotne",
+    "image": "./images/products/gavandee/ghotnee.jpg",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "Plastic Thapi",
+    "image": "./images/products/gavandee/plastic-thapi.webp",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "",
+    "image": "./images/products/plumbing/gavandee/.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "",
+    "image": "./images/products/plumbing/gavandee/.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  }
+],
+"finolex": [
+  {
+    "name": "APVC Pipes",
+    "image": "./images/products/plumbing/APVC-pipe.webp",
+    "variants": [
+      { "size": "1/2'", "price": 513  },
+      { "size": "3/4'", "price": 684 },
+      { "size": "1'", "price": 1002 },
+      { "size": "1-1/2'", "price": 1605 }
+    ]
+  },
+  {
+    "name": "CPVC Pipes",
+    "image": "./images/products/plumbing/CPVC-pipe.jpg",
+    "variants": [
+      { "size": "3/4'", "price": 376.50 }
+    ]
+  },
+  {
+    "name": "SWR Pipes",
+    "image": "./images/products/plumbing/SWR-pipe.jpg",
+    "variants": [
+      { "size": "2-1/2'", "price": 658.50 },
+      { "size": "4'", "price": 1176 }
+    ]
+  },
+  {
+    "name": "PVC Pipes",
+    "image": "./images/products/plumbing/PVC_pipe.webp",
+    "variants": [
+      { "size": "1-1/2'", "price": 120 , "feet":10 },
+      { "size": "2'", "price": 150 },
+      { "size": "2-1/2", "price": 150 },
+      { "size": "3'", "price": 180 },
+      { "size": "4'", "price": 220 }
+    ]
+  },
+  {
+    "name": "Br. Elbo",
+    "image": "./images/products/plumbing/FIN-APVC-br-elbo.png",
+    "variants": [
+      { "size": "1/2'", "price": 119 },
+      { "size": "3/4'", "price": 151.50 },
+      { "size": "1'", "price": 293.50 }
+    ]
+  },
+  {
+    "name": "Br. FTA",
+    "image": "./images/products/plumbing/FIN-APVC-br-fta.png",
+    "variants": [
+      { "size": "1/2'", "price": 114 },
+      { "size": "3/4'", "price": 142.50 },
+      { "size": "1'", "price": 247 },
+      { "size": "1-1/2'", "price": 436 }
+    ]
+  },
+  {
+    "name": "Br. MTA",
+    "image": "./images/products/plumbing/FIN-APVC-br-mta.png",
+    "variants": [
+      { "size": "1/2'", "price": 167.50 },
+      { "size": "3/4'", "price": 247.50 },
+      { "size": "1'", "price": 310.50 },
+      { "size": "1-1/2'", "price": 422 }
+    ]
+  },
+  {
+    "name": "APVC collar",
+    "image": "./images/products/plumbing/FIN-APVC-collar.png",
+    "variants": [
+      { "size": "1/2'", "price": 10 },
+      { "size": "3/4'", "price": 14 },
+      { "size": "1'", "price": 22 },
+      { "size": "1-1/2'", "price": 42 }
+    ]
+  },
+  {
+    "name": "APVC Elbo",
+    "image": "./images/products/plumbing/FIN-APVC-elbo.png",
+    "variants": [
+      { "size": "1/2'", "price": 14 },
+      { "size": "3/4'", "price": 20 },
+      { "size": "1'", "price": 34 },
+      { "size": "1-1/2'", "price": 67 }
+    ]
+  },
+  {
+    "name": "APVC Endcap",
+    "image": "./images/products/plumbing/FIN-APVC-endcap.png",
+    "variants": [
+      { "size": "1/2'", "price": 7 },
+      { "size": "3/4'", "price": 10 },
+      { "size": "1'", "price": 15 },
+      { "size": "1-1/2'", "price": 32 }
+    ]
+  },
+  {
+    "name": "APVC FTA",
+    "image": "./images/products/plumbing/FIN-APVC-fta.png",
+    "variants": [
+      { "size": "1/2'", "price": 10 },
+      { "size": "3/4'", "price": 14 },
+      { "size": "1'", "price": 21.50 },
+      { "size": "1-1/2'", "price": 39.50 }
+    ]
+  },
+  {
+    "name": "APVC hexnipple",
+    "image": "./images/products/plumbing/FIN-APVC-hexnipple.png",
+    "variants": [
+      { "size": "1/2'", "price": 5 },
+      { "size": "3/4'", "price": 8.50 },
+      { "size": "1'", "price": 13.50 },
+      { "size": "1-1/2'", "price": 32.50 }
+    ]
+  },
+  {
+    "name": "Non return halve",
+    "image": "./images/products/plumbing/FIN-APVC-nonreturnhall.png",
+    "variants": [
+      { "size": "1/2'", "price": 120 },
+      { "size": "3/4'", "price": 150 },
+      { "size": "1'", "price": 180 },
+      { "size": "1-1/2'", "price": 220 }
+    ]
+  },
+  {
+    "name": "APVC Reducer",
+    "image": "./images/products/plumbing/FIN-APVC-reducer.png",
+    "variants": [
+      { "size": "3/4'*1/2'", "price": 13.50 },
+      { "size": "1'*1/2'", "price": 23.50 },
+      { "size": "1'*3/4'", "price": 20 }
+    ]
+  },
+  {
+    "name": "APVC Show-Bend",
+    "image": "./images/products/plumbing/FIN-APVC-showbend.png",
+    "variants": [
+      { "size": "1/2'", "price": 12 },
+      { "size": "3/4'", "price": 18 },
+      { "size": "1'", "price": 27.50 },
+      { "size": "1-1/2'", "price": 55 }
+    ]
+  },
+  {
+    "name": "APVC Step-over",
+    "image": "./images/products/plumbing/FIN-APVC-stepover.png",
+    "variants": [
+      { "size": "1/2'", "price": 52 },
+      { "size": "3/4'", "price": 76.50 },
+      { "size": "1'", "price": 117 },
+      { "size": "1-1/2'", "price": 272.50 }
+    ]
+  },
+  {
+    "name": "APVC Tank Nipple",
+    "image": "./images/products/plumbing/FIN-APVC-tanknipple.jpeg",
+    "variants": [
+      { "size": "1/2'", "price": 29 },
+      { "size": "3/4'", "price": 38.50 },
+      { "size": "1'", "price": 58.50 },
+      { "size": "1-1/2'", "price": 76 }
+    ]
+  },
+  {
+    "name": "APVC Tank Socket",
+    "image": "./images/products/plumbing/FIN-APVC-tanksocket.webp",
+    "variants": [
+      { "size": "1/2'", "price": 29 },
+      { "size": "3/4'", "price": 38.50 },
+      { "size": "1'", "price": 58.80 },
+      { "size": "1-1/2'", "price": 76 }
+    ]
+  },
+  {
+    "name": "APVC Thread end cap",
+    "image": "./images/products/plumbing/FIN-APVC-threadedend.png",
+    "variants": [
+      { "size": "1/2'", "price": 7 },
+      { "size": "3/4'", "price": 10 },
+      { "size": "1'", "price": 15 },
+      { "size": "1-1/2'", "price": 30 }
+    ]
+  },
+  {
+    "name": "APVC Union",
+    "image": "./images/products/plumbing/FIN-APVC-union.png",
+    "variants": [
+      { "size": "1/2'", "price": 35.50 },
+      { "size": "3/4'", "price": 46 },
+      { "size": "1'", "price": 72 },
+      { "size": "1-1/2'", "price": 142 }
+    ]
+  },
+  {
+    "name": "Bush",
+    "image": "./images/products/plumbing/FIN-APVC-bush.png",
+    "variants": [
+      { "size": "3/4'*1/2'", "price": 5 },
+      { "size": "1'*1/2'", "price": 11.50 },
+      { "size": "1'*3/4'", "price": 7.50 },
+      { "size": "1-1/2'*1/2'", "price": 27.50 },
+      { "size": "1-1/2'*3/4'", "price": 28 },
+      { "size": "1-1/2'*1'", "price": 24.50 }
+    ]
+  },
+  {
+    "name": "APVC Reduce tee",
+    "image": "./images/products/plumbing/FIN-APVCreducetee.png",
+    "variants": [
+      { "size": "1'*1/2'", "price": 43.50 },
+      { "size": "1'*3/4'", "price": 43.50 },
+      { "size": "1-1/2'*1/2'", "price": 87 },
+      { "size": "1-1/2'*3/4'", "price": 90 },
+      { "size": "1-1/2'*1'", "price": 95.50 }
+    ]
+  },
+  {
+    "name": "CPVC Ballvalve",
+    "image": "./images/products/plumbing/FIN-CPVC-ballvalve.png",
+    "variants": [
+      { "size": "3/4'", "price": 171 }
+    ]
+  },
+  {
+    "name": "CPVC Tank Socket",
+    "image": "./images/products/plumbing/FIN-APVC-tanksocket.png",
+    "variants": [
+      { "size": "3/4'", "price": 62.50 }
+    ]
+  },
+  {
+    "name": "CPVC Bend",
+    "image": "./images/products/plumbing/FIN-CPVC-Bend.png",
+    "variants": [
+      { "size": "3/4'", "price": 45.50 }
+    ]
+  },
+  {
+    "name": "CPVC Br. tee",
+    "image": "./images/products/plumbing/FIN-CPVC-br-tee.png",
+    "variants": [
+      { "size": "3/4'", "price": 139 }
+    ]
+  },
+  {
+    "name": "CPVC Br. Elbo",
+    "image": "./images/products/plumbing/FIN-CPVC-br.elbo.png",
+    "variants": [
+      { "size": "3/4'", "price": 101.50 }
+    ]
+  },
+  {
+    "name": "CPVC Tank Nipple",
+    "image": "./images/products/plumbing/FIN-APVC-tankniple.jpg",
+    "variants": [
+      { "size": "3/4'", "price": 67.50 }
+    ]
+  },
+  {
+    "name": "CPVC Br. FTA",
+    "image": "./images/products/plumbing/FIN-CPVC-br.fta.png",
+    "variants": [
+      { "size": "3/4'", "price": 209 }
+    ]
+  },
+  {
+    "name": "CPVC Bush",
+    "image": "./images/products/plumbing/FIN-CPVC-bush.png",
+    "variants": [
+      { "size": "3/4'*1/2'", "price": 12 },
+      { "size": "1'*1/2'", "price": 27 },
+      { "size": "1'*3/4'", "price": 20 }
+    ]
+  },
+  {
+    "name": "CPVC Collar",
+    "image": "./images/products/plumbing/FIN-CPVC-collar.png",
+    "variants": [
+      { "size": "3/4'", "price": 16.50 }
+    ]
+  },
+  {
+    "name": "CPVC Cross tee",
+    "image": "./images/products/plumbing/FIN-CPVC-crosstee.png",
+    "variants": [
+      { "size": "3/4'", "price": 65 }
+    ]
+  },
+  {
+    "name": "CPVC elbo",
+    "image": "./images/products/plumbing/FIN-CPVC-elbo.png",
+    "variants": [
+      { "size": "3/4'", "price": 19.50 }
+    ]
+  },
+  {
+    "name": "CPVC Endcap",
+    "image": "./images/products/plumbing/FIN-CPVC-endcap.png",
+    "variants": [
+      { "size": "3/4'", "price": 14.50 }
+    ]
+  },
+  {
+    "name": "CPVC FTA",
+    "image": "./images/products/plumbing/FIN-CPVC-fta.png",
+    "variants": [
+      { "size": "3/4'", "price": 24 }
+    ]
+  },
+  {
+    "name": "CPVC Br. MTA",
+    "image": "./images/products/plumbing/FIN-CPVC-MTA.png",
+    "variants": [
+      { "size": "3/4'", "price": 209 }
+    ]
+  },
+  {
+    "name": "CPVC MTA",
+    "image": "./images/products/plumbing/FIN-CPVC-mtareg.png",
+    "variants": [
+      { "size": "3/4'", "price": 24 }
+    ]
+  },
+  {
+    "name": "CPVC Show bend",
+    "image": "./images/products/plumbing/FIN-CPVC-showbend.png",
+    "variants": [
+      { "size": "3/4'", "price": 29 }
+    ]
+  },
+  {
+    "name": "CPVC Tee",
+    "image": "./images/products/plumbing/FIN-CPVC-tee.png",
+    "variants": [
+      { "size": "3/4'", "price": 33 }
+    ]
+  },
+  {
+    "name": "CPVC Reducing tee",
+    "image": "./images/products/plumbing/FIN-CPVC-teereduce.png",
+    "variants": [
+      { "size": "3/4'*1/2'", "price": 46.50 },
+      { "size": "1'*1/2'", "price": 75.50 },
+      { "size": "1'*3/4'", "price": 87.50 }
+    ]
+  },
+  {
+    "name": "CPVC Union",
+    "image": "./images/products/plumbing/FIN-CPVC-union.png",
+    "variants": [
+      { "size": "3/4'", "price": 90.50 }
+    ]
+  },
+  {
+    "name": "SWR Collar",
+    "image": "./images/products/plumbing/FIN-SWR-collar.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 81 },
+      { "size": "4'", "price": 147 }
+    ]
+  },
+  {
+    "name": "SWR Plain Tee ",
+    "image": "./images/products/plumbing/FIN-SWR-plain tee.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 146.50 },
+      { "size": "4'", "price": 265.50 }
+    ]
+  },
+  {
+    "name": "SWR Door Bend",
+    "image": "./images/products/plumbing/FIN-SWR-plunbend.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 131 },
+      { "size": "4'", "price": 222 }
+    ]
+  },
+  {
+    "name": "SWR Reducer ",
+    "image": "./images/products/plumbing/FIN-SWR-reducer.png",
+    "variants": [
+      { "size": "2-1/2'*4'", "price": 131 }
+    ]
+  },
+  {
+    "name": "SWR Show Bend",
+    "image": "./images/products/plumbing/FIN-SWR-showbend.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 97.50 },
+      { "size": "4'", "price": 156.50 }
+    ]
+  },
+  {
+    "name": "SWR Bend",
+    "image": "./images/products/plumbing/SWR-bend.webp",
+    "variants": [
+      { "size": "2-1/2'", "price": 104.50 },
+      { "size": "4'", "price": 181.50 }
+    ]
+  },
+  {
+    "name": "SWR Clampa ",
+    "image": "./images/products/plumbing/SWR-clampa.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 14 },
+      { "size": "4'", "price": 16 }
+    ]
+  },
+  {
+    "name": "SWR Door Tee",
+    "image": "./images/products/plumbing/FIN-SWR-Plugtee.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 176.50 },
+      { "size": "4'", "price": 316 }
+    ]
+  },
+  {
+    "name": "Lubricant",
+    "image": "./images/products/plumbing/lubricant.png",
+    "variants": [
+      { "size": "30ml", "price": 30 },
+      { "size": "50ml", "price": 40 }
+    ]
+  },
+  {
+    "name": "APVC Solvent",
+    "image": "./images/products/plumbing/FIN_APVC-soln.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "CPVC Solvent",
+    "image": "./images/products/plumbing/CPVC-soln.png",
+    "variants": [
+      { "size": "2-1/2'", "price": 120 },
+      { "size": "4'", "price": 150 }
+    ]
+  },
+  {
+    "name": "Jai Kisan Tube",
+    "image": "./images/products/plumbing/jai_kisantube.webp",
+    "variants": [
+      { "size": "10ml", "price": 10 },
+      { "size": "25ml", "price": 30 }
+    ]
+  },
+  {
+    "name": "Jai Kisan",
+    "image": "./images/products/plumbing/jai-kisansoln.jpg",
+    "variants": [
+      { "size": "50ml", "price": 70 },
+      { "size": "100ml", "price": 120 },
+      { "size": "250ml", "price": 250 },
+      { "size": "500ml", "price": 500 }
+    ]
+  }
+]
+}

@@ -1,0 +1,350 @@
+/* ========== Global Reset ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+}
+
+.head1{
+  text-align: center;
+  padding: 10px;
+}
+/* ========== Navbar ========== */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2874f0;
+  padding: 10px 20px;
+  color: #fff;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 70px;
+  margin-left: 60px;
+}
+
+.search-bar {
+  flex: 0.9;
+  display: flex;
+  align-items: center;
+  margin: 0 20px;
+}
+
+.search-bar input {
+  flex: 0.9;
+  padding: 8px;
+  font-size: 14px;
+  background-color: #fff;
+  border: none;
+  border-radius: 4px 0 0 4px;
+  outline: none;
+}
+
+.search-bar button {
+  margin-left: 3px;
+  padding: 8px 10px;
+  background-color: #555;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  color: #fff;
+}
+
+.nav-opt {
+  margin-right: 10px;
+  background-color: #2874f0;
+}
+
+.nav-opt a {
+  color: white;
+  text-decoration: none;
+  margin-left: 40px;
+  font-size: 14px;
+}
+
+/* ========== Mobile Navbar ========== */
+@media (max-width: 768px) {
+  .nav-opt {
+    display: none;
+    flex-direction: column;
+    background: #222;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    width: 100%;
+    text-align: center;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-opt.active {
+    display: flex;
+  }
+}
+
+/* ========== Category Bar ========== */
+.category-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #f1f1f1;
+  padding: 10px 0;
+}
+
+.category-bar a {
+  text-decoration: none;
+  color: black;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* ========== Homepage Brand Cards ========== */
+.cardcontainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 30px;
+}
+
+.cardcontainer .cards {
+  width: 220px;
+  height: 260px;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  text-align: center;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.cardcontainer .cards img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.cardcontainer .cards:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* ========== Product Page Cards ========== */
+#product-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 30px;
+}
+
+.card, .product-card {
+  width: 250px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover, .product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  margin: 10px 0;
+  font-size: 18px;
+  color: #222;
+}
+
+.product-card p {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+.product-card button {
+  background-color: #2874f0;
+  border: none;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  
+}
+
+.product-card button:hover {
+  background-color: #1a5dc9;
+}
+
+/* ========== Responsive Cards ========== */
+@media (max-width: 1024px) {
+  .product-card, .cardcontainer .cards {
+    width: 45%;
+  }
+}
+
+@media (max-width: 600px) {
+  .product-card, .cardcontainer .cards {
+    width: 90%;
+  }
+}
+
+.size-select {
+  padding: 6px;
+  font-size: 14px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  width: 70%;
+}
+.price-display {
+  font-weight: bold;
+  color: #333;
+}
+
+.cart-section {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  margin: 20px auto;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  padding: 8px 0;
+}
+
+.remove-btn {
+  background: #333;
+  color: pink;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+#btn-pay {
+  display: block;              /* Makes it take up full line */
+  margin: 20px auto;           /* Centers horizontally */
+  padding: 10px 25px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#btn-pay:hover {
+  background-color: #0056b3;
+}
+
+#cart-total{
+  display: inline-block;
+  margin: 20px auto;
+}
+
+.pdf-btn {
+  display: block;
+  margin: 10px auto 20px auto;   /* Adds spacing above and below */
+  padding: 10px 20px;
+  background-color: #28a745;     /* A fresh green tone */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background-color 0.3s ease;
+}
+
+.pdf-btn:hover {
+  background-color: #218838;     /* Darker green on hover */
+}
+
+/* ========== Footer ========== */
+.footer {
+  background-color: #222;
+  color: #fff;
+  padding: 40px 20px 20px;
+  margin-top: auto;
+  font-size: 14px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  margin: 20px;
+  min-width: 200px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  color: #f5c518;
+  margin-bottom: 15px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #444;
+  font-size: 13px;
+  color: #aaa;
+}
+

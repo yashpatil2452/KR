@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KR-Hardware and Electrical</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="icon" href="/images/favicon_io/favicon.ico" type="image/x-icon">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+    <header>
+        <div class="nav">
+            <div class="logo">
+                <img src="./images/logokr.png" alt="Logo-KR">
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for Products,Brands And More">
+                <button>Search</button>
+            </div>
+            <div class="nav-opt">
+                <a href="login.html">Login</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About us!</a>
+            </div>
+            <div class="menu-icon">&#9776</div>
+        </div>
+    </header>
+    <br> 
+    <div class="head1">
+      <h1>KR - Electrical & Hardware Store, Kaneri.</h1>
+      <p> Browse Products by Selecting a Brand or Profession Below</p>
+    </div>
+
+  <div class="cardcontainer">
+    <div class="cards" data-category="pipes" onclick="opencategory(this)">
+      <img src="./images/brands/pipeswala.png" alt="pipeswala">
+      <h2>PIPES</h2>
+    </div>
+    <div class="cards" data-category="plumber" onclick="opencategory(this)">
+      <img src="./images/brands/plumber.webp" alt="paras-logo">
+      <h2>PLUMBING</h2>
+    </div>
+    <div class="cards" data-category="gavande" onclick="opencategory(this)">
+      <img src="./images/brands/gavande.webp" alt="gavande">
+      <h2>GAVANDEE</h2>
+    </div>
+    <div class="cards" data-category="contractdar" onclick="opencategory(this)">
+      <img src="./images/brands/contractdar.jpg" alt="contractdar">
+      <h2>BUILDER</h2>
+    </div>
+    <div class="cards" data-category="electrican" onclick="opencategory(this)">
+      <img src="./images/brands/electrican.png" alt="electrical">
+      <h2>ELECTRICAL</h2>
+    </div>
+    <div class="cards" data-category="carpainter" onclick="opencategory(this)">
+      <img src="./images//brands/carpainter.png" alt="carpainter">
+      <h2>SUTAR</h2>
+    </div>
+    <div class="cards" data-category="fabrication" onclick="opencategory(this)">
+      <img src="./images/brands/fabrication.webp" alt="fabrication">
+      <h2>FABRICATION</h2>
+    </div>
+    <div class="cards" data-category="tile" onclick="opencategory(this)">
+      <img src="./images/brands/tile-fit.webp" alt="tile-fit">
+      <h2>TILE</h2>
+    </div>
+    <div class="cards" data-category="finolex" onclick="opencategory(this)">
+      <img src="./images/brands/finolex-logo.jpg" alt="finolex-logo">
+      <h2>FINOLEX</h2>
+    </div>
+    <div class="cards" data-category="samruddhi" onclick="opencategory(this)">
+      <img src="./images/brands/samruddhi.jpg" alt="samruddhi">
+      <h2>SAMRUDDHI</h2>
+    </div>
+  </div><br><br><br><hr><br>
+  
+  <div class="cart-section">
+  <h2>🛒 Cart</h2>
+  <div id="cart-items"></div>
+  <h3 id="cart-total">Total: ₹0</h3>
+  <button onclick="window.location.href='payment.html'" id="btn-pay">Proceed to Payment</button>
+  <button onclick="downloadPDF()" class="pdf-btn">Download Bill as PDF</button>
+  <br><br><hr>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>KR - Electrical & Hardware</h3>
+        <p>Your trusted supplier of electrical and plumbing materials.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact Us</h4>
+        <p>Email: support@kr.com</p>
+        <p>Phone: +91 9022652452</p>
+        <p>Address: Kaneri, Maharashtra, India</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 KR. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="./js/main.js"></script>
+</body>
+</html>
